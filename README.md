@@ -18,9 +18,7 @@
 
 ## `> Sobre`
 
-Atualmente **realizo** curso de Técnico em Informática no Grau Técnico.
-
-Nesse espaço reúno meus projetos acadêmicos realizados no curso.
+Atualmente **cursando** Técnico em Informática no Grau Técnico. Nesse espaço reúno meus projetos acadêmicos realizados no curso.
 
 ---
 
