@@ -20,21 +20,9 @@
 
 ## `> whoami`
 
-Olá! Sou **Lucas Fernandes**, estudante de Técnico em Informática.
+Atualmente **realizo** curso de Técnico em Informática no Grau Técnico.
 
-Tenho maior afinidade com **desenvolvimento Frontend**, gosto de explorar tecnologias, construir interfaces e transformar ideias em projetos funcionais.
-
-Este espaço reúne meus projetos, experimentos e aprendizados na área de tecnologia.
-
-```bash
-lucas@github:~$ cat about.txt
-
-Name: Lucas Fernandes
-Focus: Frontend Development
-Education: Técnico em Informática
-Interests: Web Development, UI and Technology
-Status: Always learning and building.
-```
+Nesse espaço reúno meus projetos acadêmicos realizados no curso.
 
 ---
 
