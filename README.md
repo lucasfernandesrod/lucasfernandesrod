@@ -30,6 +30,11 @@ Sistema web para controle de estoque de equipamentos de TI, desenvolvido com Pyt
 
 [![TechStock](https://img.shields.io/badge/Repository-TechStock-7C3AED?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lucasfernandesrod/techstock)
 
+### Brasil Além do Horizonte
+
+Sistema web de destinos turísticos do Brasil, com tema já pré-definido pelo instrutor. Onde pude aplicar o que aprendi e pesquisei na disciplina em HTML, e principalmente no Java Script e CSS.
+
+[![TechStock](https://img.shields.io/badge/Repository-brasil-alem-do-horizonte-7C3AED?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lucasfernandesrod/brasil-alem-do-horizonte.git)
 
 ---
 
