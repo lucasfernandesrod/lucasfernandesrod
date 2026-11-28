@@ -10,7 +10,7 @@
 
   ### `Estudante de Técnico em Informática `
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=550&lines=Welcome+to+my+GitHub!;Building+projects+and+learning;Exploring+the+world+of+Frontend" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=550&lines=Welcome+to+my+GitHub!;Building+projects+and+learning" alt="Typing SVG" />
 
 </div>
 
