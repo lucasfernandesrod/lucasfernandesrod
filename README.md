@@ -16,7 +16,7 @@
 
 ---
 
-## `> whoami`
+## `> Sobre`
 
 Atualmente **realizo** curso de Técnico em Informática no Grau Técnico.
 
@@ -37,9 +37,8 @@ Sistema web para controle de estoque de equipamentos de TI, desenvolvido com Pyt
 
 <div align="center">
 
-  ### `> echo "Thanks for visiting!"`
+  ### `> echo "Valeu por visitar!"`
 
-  **Building. Learning. Improving.**
 
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:5B21B6,100:0D1117&height=100&section=footer" width="100%" />
 
