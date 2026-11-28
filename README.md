@@ -8,7 +8,7 @@
 
   <img src="https://capsule-render.vercel.app/api?type=venom&height=180&color=0:5B21B6,50:2563EB,100:0D1117&text=LUCAS%20FERNANDES&fontColor=FFFFFF&fontSize=42&fontAlignY=50&animation=fadeIn" width="100%" />
 
-  ### `Estudante de Técnico de Informática `
+  ### `Estudante de Técnico em Informática `
 
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=550&lines=Welcome+to+my+GitHub!;Building+projects+and+learning;Exploring+the+world+of+Frontend" alt="Typing SVG" />
 
