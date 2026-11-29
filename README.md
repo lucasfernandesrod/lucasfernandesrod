@@ -34,6 +34,13 @@ Atualmente **cursando** Técnico em Informática na Grau Técnico. Neste espaço
 
 ## `> Alguns projetos`
 
+### Brasil Além do Horizonte
+
+Guia interativo de destinos turísticos do Brasil, com tema predefinido pelo instrutor. Nele apliquei o que aprendi e pesquisei na disciplina de HTML, e principalmente CSS e JavaScript.
+
+[![Repositório Brasil Além do Horizonte](https://img.shields.io/badge/Repositório-Brasil_Al%C3%A9m_do_Horizonte-7C3AED?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lucasfernandesrod/brasil-alem-do-horizonte)
+[![Site Brasil Além do Horizonte](https://img.shields.io/badge/Ver_site-online-2563EB?style=for-the-badge&logo=githubpages&logoColor=white)](https://lucasfernandesrod.github.io/brasil-alem-do-horizonte/)
+
 ### TechStock
 
 Meu primeiro projeto no curso: sistema web para controle de estoque de equipamentos de TI, desenvolvido com Python e Flask.
@@ -41,12 +48,6 @@ Meu primeiro projeto no curso: sistema web para controle de estoque de equipamen
 [![Repositório TechStock](https://img.shields.io/badge/Repositório-TechStock-7C3AED?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lucasfernandesrod/techstock)
 [![Site TechStock](https://img.shields.io/badge/Ver_site-online-2563EB?style=for-the-badge&logo=render&logoColor=white)](https://techstock-nqhm.onrender.com/)
 
-### Brasil Além do Horizonte
-
-Guia interativo de destinos turísticos do Brasil, com tema predefinido pelo instrutor. Nele apliquei o que aprendi e pesquisei na disciplina de HTML, CSS e, principalmente, JavaScript.
-
-[![Repositório Brasil Além do Horizonte](https://img.shields.io/badge/Repositório-Brasil_Al%C3%A9m_do_Horizonte-7C3AED?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lucasfernandesrod/brasil-alem-do-horizonte)
-[![Site Brasil Além do Horizonte](https://img.shields.io/badge/Ver_site-online-2563EB?style=for-the-badge&logo=githubpages&logoColor=white)](https://lucasfernandesrod.github.io/brasil-alem-do-horizonte/)
 
 ---
 
